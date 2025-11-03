@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: o;
+  box-sizing: border-box;
+}
+
+header {
+  border: grey solid 2px;
+  background-color: orange;
+}
+header h1 {
+  color: yellowgreen;
+}
+header p {
+  color: yellow;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+}
+
+.card {
+  border: solid 2px black;
+  width: 300px;
+  height: 200px;
+  background-image: url("https://wp-cdn.typhur.com/wp-content/uploads/2025/01/homemade-pizza-in-air-fryer.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.box-pai {
+  border: solid 3px red;
+  width: 300px;
+  height: 200px;
+  padding: 50px;
+}
+.box-pai .box-filha {
+  width: 200px;
+  height: 100px;
+  border: solid 5px blue;
+  padding: 10px;
+}
+
+main {
+  background-image: url(./img/proj1.jpg);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding-top: 55px;
+}
+
+.form-container {
+  margin: 50px;
+  height: 66vh;
+  width: 30vw;
+  background-color: white;
+  display: inline-block;
+  padding: 40px 40px 50px 10px;
+  border-radius: 34px;
+}
+.form-container h1 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+.form-container form input[type=text],
+.form-container form input[type=email],
+.form-container form input[type=password],
+.form-container form input[type=tel] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 15px;
+  font-size: 14px;
+  box-shadow: slateblue;
+}
+.form-container form div input[type=text],
+.form-container form div input[type=tel] {
+  width: 40%;
+  display: inline-block;
+}
+
+button {
+  background-color: red;
+  color: white;
+  display: block;
+  margin: 20px;
+  margin-left: 130px;
+  width: 50%;
+  height: 50px;
+  border-radius: 10px;
+}/*# sourceMappingURL=style.css.map */
