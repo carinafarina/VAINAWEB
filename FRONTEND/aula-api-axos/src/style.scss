@@ -1,0 +1,35 @@
+article{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease;
+    width: 20vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    img{
+        width: 20%;
+    }
+}
+p{
+    width: 80%;
+    
+}
+h2{
+    //width: 70%;
+    font-size: 17px;
+    text-align: center;
+}
+button{
+    padding:  20px 30px;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    
+}
+div{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}

@@ -1,0 +1,1 @@
+let alunoComCamera = ["Karina", "Gabriela", "Pedro", "Igor"] 

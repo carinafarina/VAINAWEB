@@ -1,0 +1,30 @@
+🚀 Meu Teste para a Agência Trii
+Este é o projeto que eu fiz para tentar uma vaga de estagiário na Agência Trii. O objetivo era criar uma página de internet com um formulário 
+de "Peça seu orçamento", igualzinho ao desenho que eles me deram.
+
+
+
+
+🛠️ O que eu usei?
+HTML: Para montar o "esqueleto" da página.
+
+CSS: Para colocar as cores, as sombras e deixar tudo bonito.
+
+JavaScript: Para ser o "cérebro" da página e fazer os avisos funcionarem.
+
+✨ O que o projeto faz?
+
+Ficou igual ao desenho: Eu segui cada detalhe da imagem que a agência me mandou.
+
+O texto que "flutua": Quando você clica para escrever seu nome ou e-mail, o título do campo sobe para dar espaço. Esse era o grande desafio do 
+teste!.
+
+
+Aviso de erro: Se você tentar enviar o formulário sem escrever nada, o site percebe e avisa que está faltando informação.
+
+
+Mensagem de Sucesso: Quando você preenche tudo certinho e clica em "Enviar", aparece uma mensagem dizendo que deu tudo certo.
+
+
+📂 Como abrir?
+É só abrir o arquivo chamado index.html em qualquer navegador (como o Chrome ou Edge) para ver o resultado.
